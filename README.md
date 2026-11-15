@@ -1,0 +1,1 @@
+This project studies whether people who report higher trust in AI advice switch from correct answers to incorrect recommendations more often. It uses a public dataset to compare self-reported trust with changes in participants’ decisions.
